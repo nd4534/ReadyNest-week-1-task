@@ -1,0 +1,22 @@
+==================================================
+       GLOBAL SUPERSTORE - BUSINESS INSIGHTS
+==================================================
+
+1. CATEGORY PERFORMANCE TOP DRIVER:
+   The 'Technology' category is the primary engine of profitability,
+   generating a total net profit of $663,778.73.
+
+2. PROMOTIONAL DISCOUNT RISK PROFILE:
+   Transactions with promotional discounts exceeding 20% are highly inefficient.
+   The average profit for these high-discount orders is $-71.92,
+   indicating that aggressive discounting heavily erodes our margins.
+
+3. ANOMALY ANALYSIS - MAXIMUM SINGLE LOSS:
+   Our deepest single-order loss occurred on the product:
+   'Cubify CubeX 3D Printer Double Head Print'
+   resulting in a net loss of $-6,599.98 in Lancaster, United States.
+   This was heavily driven by a 70.0% discount.
+
+4. ANOMALY ANALYSIS - MAXIMUM SINGLE WIN:
+   Our most profitable single transaction yielded $8,399.98
+   selling 'Canon imageCLASS 2200 Advanced Copier' in Lafayette, United States.

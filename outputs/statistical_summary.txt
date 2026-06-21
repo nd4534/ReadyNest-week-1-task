@@ -1,0 +1,10 @@
+==================================================
+      GLOBAL SUPERSTORE DATASET SUMMARY
+==================================================
+Total Transactions Processed: 51290
+Date Range Analyzed: 2011-01-01 to 2014-12-31
+
+Key Financial Performance Metrics:
+  - Total Sales: $12,642,501.91
+  - Total Profit: $1,467,457.29
+  - Overall Profit Margin: 11.61%
